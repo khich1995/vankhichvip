@@ -1632,7 +1632,8 @@ https://436f59579436473e8168284cac5d725f.mediatailor.us-east-1.amazonaws.com/v1/
 #-'z-phim ma kinh dj-#
 
 #EXTINF:-1 tvg-id="phutho" group-title="Khích TiVi Quốc Tế" tvg-logo="https://i.ibb.co/0j6VZBz/2023-11-23-khichtv-thrill.png",THRILL HD
-https://cdn10jtedge.indihometv.com/atm/DASH/thrill/manifest.mpd
+http://50.7.233.114:8278/Thrill/playlist.m3u8
+#https://cdn10jtedge.indihometv.com/atm/DASH/thrill/manifest.mpd
 #https://thriller-rakuten-tv-es.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6480/master.m3u8
 #EXTINF:-1 group-title="Kênh Jungo (Thử Nghiệm)" tvg-logo="https://i.ibb.co/s3zD2WC/image.png" tvg-id="", Screamflix HD
 https://zylo-screamin-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-zylo-screamin-rakuten/CDN/master.m3u8
@@ -1692,7 +1693,7 @@ https://live.eac-news.com/live/streams/cinema_world_2.m3u8
 #×-==_--÷HBO GO-'"'-#
 
 #EXTINF:-1 tvg-id="hbo" group-title="❤|HBO" tvg-logo="https://i.ibb.co/cx0DcJq/kh-ch-TV-logo-HBO.jpg", HBO FHD🇨🇳
-http://104.250.145.76/livehttpplay?channel_id=23356
+http://50.7.233.114:8278/hbo/playlist.m3u8
 #EXTINF:-1 tvg-id="hbo" group-title="❤|HBO" tvg-logo="https://i.ibb.co/f4TSctD/Khichtv-hbo-hd.jpg", HBO HD🇨🇳
 https://cdn10jtedge.indihometv.com/atm/DASH/hbo/manifest.mpd
 #EXTINF:-1 tvg-id="hits" group-title="❤|HBO" tvg-logo="https://i.ibb.co/Tv3RzdF/HBO-HITS-Khich-TV.png", HBO HITS 
