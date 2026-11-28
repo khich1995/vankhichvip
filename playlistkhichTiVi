@@ -1679,7 +1679,7 @@ https://live.eac-news.com/live/streams/rock_entertainment.m3u8
 #EXTINF:-1 tvg-id="blueantext" group-title="Khích TiVi" tvg-logo="https://i.ibb.co/pdXJvJc/ROCK-Action-khich-TV.jpg" ,ROCK Action FHD
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/81.0.4044.138 Safari/537.36
-https://live.eac-news.com/live/streams/rock_action.m3u8
+http://50.7.233.114:8278/Rockaction/playlist.m3u8
 #×'c×=%Quốc Tế kix-":-#
 #EXTINF:-1 tvg-id="blueantent" group-title="🎬 Khích TiVi" tvg-logo="https://i.ibb.co/j6vx4SJ/Rock-Entertainment-khichTV.png" ,Rock Entertainment HD
 https://cdn.pdtvhd.com/live/streams/pdtvhdmovies.m3u8
