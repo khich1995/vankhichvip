@@ -1698,25 +1698,25 @@ http://50.7.233.114:8278/Hbo/playlist.m3u8
 http://50.7.233.114:8278/hbo_twn/playlist.m3u8
 #EXTINF:-1 tvg-id="hits" group-title="❤|HBO" tvg-logo="https://i.ibb.co/Tv3RzdF/HBO-HITS-Khich-TV.png", HBO HITS 
 #EXTINF:-1 tvg-id="hbohits" group-title="❤|HBO" tvg-logo="https://i.ibb.co/Tv3RzdF/HBO-HITS-Khich-TV.png", HBO HITS HD🇨🇳
-http://50.7.233.114:8278/hbohits_twn/playlist.m3u8
+http://50.7.233.114:8278/Hbofamily/playlist.m3u8
 #EXTINF:-1 tvg-id="hbofamily" group-title="❤|HBO" tvg-logo="https://i.ibb.co/YfkWh1p/Khich-TV-HBO-FAMILY.png", HBO FAMILY HD🇨🇳
 http://50.7.233.114:8278/hbofamily_twn/playlist.m3u8
 #https://cdn10jtedge.indihometv.com/atm/DASH/hbofamily /manifest.mpd
 #EXTINF:-1 tvg-id="hbosignature" group-title="❤|HBO" tvg-logo="https://i.ibb.co/km8Tfkz/20231219-113613.jpg",hbosignature 
 http://50.7.233.114:8278/hbosignature_twn/playlist.m3u8
 #EXTINF:-1 tvg-id="cinemax" group-title="❤️| KÊNH Cinexam ASIA" tvg-logo="https://static2.vieon.vn/vieplay-image/thumbnail_v4/2022/08/04/ygyxarf0_cinemax_ngang_296_168.webp", CINEMAX 🇨🇳  
-https://cdn10jtedge.indihometv.com/atm/DASH/cinemax/manifest.mpd
+http://50.7.233.114:8278/cinemax_twn/playlist.m3u8
 #EXTINF:-1 tvg-id="animax" group-title="❤️| KÊNH Cinexam ASIA" tvg-logo="https://static2.vieon.vn/vieplay-image/thumbnail_v4/2022/08/04/ygyxarf0_cinemax_ngang_296_168.webp", CINEMAX
 https://cdn.inteltelevision.com/4987/Cinemax/playlist.m3u8?t=1776701083&token=2abf6b3c6de6763c0c0d311a673c6223
 #EXTINF:-1 tvg-id="axn" group-title="🎬khichtivi| Giải trí" tvg-logo="https://static2.vieon.vn/vieplay-image/thumbnail_v4/2022/08/04/0z3i6qi1_axn_ngang6f7ad337e4ecb9e57fffad9974d05061_296_168.webp", AXN HD 🇨🇳
-http://104.250.145.76/livehttpplay?channel_id=23311
+http://50.7.233.114:8278/axn_twn/playlist.m3u8
 #https://streamer1.nexgen.bz/AXN/index.m3u8
 #EXTINF:-1 tvg-id="js2" group-title="🎬khichtivi| Giải trí" tvg-logo="https://i.ibb.co/DM9Bg20/axn-movies-khichtv.png",AXN MOVIES HD 🇨🇳
 https://fxtvhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="js2" group-title="🎬khichtivi| Giải trí" tvg-logo="https://i.ibb.co/CKfZ5H1/axn-whte-khichtv.png",AXN WHITE HD 🇨🇳
 https://toonixhls.wns.live/hls/stream.m3u8
 #EXTINF: -1 tvg-id = "warnertvhd" group-title = "🎬 khichtivi| Giải trí" tvg-logo ="https://static2.vieon.vn/vieplay-image/thumbnail_v4/2021/07/23/c37bx4qh_warner-tvd0ed4cb02178a26ee0b01a30f94e47e4_296_168.webp", Warner TV 🇨🇳
-https://cdn10jtedge.indihometv.com/atm/DASH/warnertv/manifest.mpd
+http://50.7.233.114:8278/warnertv_twn/playlist.m3u8
 #http://nor3live.win:80/livehttpplay?channel_id=23360
 #EXTINF: -1 tvg-id = "warnertvhd" group-title = "🎬 khichtivi| Giải trí" tvg-logo ="https://static2.vieon.vn/vieplay-image/thumbnail_v4/2021/07/23/c37bx4qh_warner-tvd0ed4cb02178a26ee0b01a30f94e47e4_296_168.webp", Warner TV
 #EXTVLCOPT: http-user-agent = KhichTivi
