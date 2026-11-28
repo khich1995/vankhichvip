@@ -1682,7 +1682,7 @@ https://live.eac-news.com/live/streams/rock_entertainment.m3u8
 http://50.7.233.114:8278/Rockaction/playlist.m3u8
 #×'c×=%Quốc Tế kix-":-#
 #EXTINF:-1 tvg-id="blueantent" group-title="🎬 Khích TiVi" tvg-logo="https://i.ibb.co/j6vx4SJ/Rock-Entertainment-khichTV.png" ,Rock Entertainment HD
-https://cdn.pdtvhd.com/live/streams/pdtvhdmovies.m3u8
+http://1.34.90.164:1863/udp/230.1.2.181:11111
 #https://stream1.cinerama.uz/1232/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="blueantext" group-title="Khích TiVi" tvg-logo="https://i.ibb.co/v1ByMFd/64e856a6acfdaa1696434e93-icons-action-p-800.webp" ,ROCK Action HD
 #http://1.34.90.164:1863/udp/230.1.2.181:11111
@@ -1698,10 +1698,9 @@ http://50.7.233.114:8278/Hbo/playlist.m3u8
 http://50.7.233.114:8278/hbo_twn/playlist.m3u8
 #EXTINF:-1 tvg-id="hits" group-title="❤|HBO" tvg-logo="https://i.ibb.co/Tv3RzdF/HBO-HITS-Khich-TV.png", HBO HITS 
 #EXTINF:-1 tvg-id="hbohits" group-title="❤|HBO" tvg-logo="https://i.ibb.co/Tv3RzdF/HBO-HITS-Khich-TV.png", HBO HITS HD🇨🇳
-http://50.7.233.114:8278/Hbofamily/playlist.m3u8
+http://50.7.233.114:8278/Hbohits/playlist.m3u8
 #EXTINF:-1 tvg-id="hbofamily" group-title="❤|HBO" tvg-logo="https://i.ibb.co/YfkWh1p/Khich-TV-HBO-FAMILY.png", HBO FAMILY HD🇨🇳
-http://50.7.233.114:8278/hbofamily_twn/playlist.m3u8
-#https://cdn10jtedge.indihometv.com/atm/DASH/hbofamily /manifest.mpd
+http://50.7.233.114:8278/Hbofamily/playlist.m3u8
 #EXTINF:-1 tvg-id="hbosignature" group-title="❤|HBO" tvg-logo="https://i.ibb.co/km8Tfkz/20231219-113613.jpg",hbosignature 
 http://50.7.233.114:8278/hbosignature_twn/playlist.m3u8
 #EXTINF:-1 tvg-id="cinemax" group-title="❤️| KÊNH Cinexam ASIA" tvg-logo="https://static2.vieon.vn/vieplay-image/thumbnail_v4/2022/08/04/ygyxarf0_cinemax_ngang_296_168.webp", CINEMAX 🇨🇳  
@@ -1726,9 +1725,9 @@ http://nor3live.win:80/livehttpplay?channel_id=23350
 
 #EXTINF:-1 tvg-id="blueantext" group-title="KhíchTiVi" tvg-logo="https://i.ibb.co/ZdQJD65/Rock-Entertainment-p-500.png",Rock Extreme
 #EXTINF:-1COPT:http-user-agent=Dalvik/2.1.0
-http://104.250.145.76/livehttpplay?channel_id=23358
+
 #EXTINF: -1 tvg-id = "kix" group-title = "🎬 khichtivi| Giải trí" tvg-logo ="https://static2.vieon.vn/vieplay-image/thumbnail_v4/2022/02/21/h8hfr6y8_thumbnail-kix-copy_296_168.webp", KIX HD sia🇲🇾 
-https://cdn10jtedge.indihometv.com/atm/DASH/kix/manifest.mpd
+
 #EXTINF: -1 tvg-id = "kix" group-title = "🎬 khichtivi| Giải trí" tvg-logo ="https://autenticatv.pe/wp-content/uploads/2021/01/logo-web.png", Auténtica HD
 https://live.obslivestream.com/autenticatvmux/index.m3u8
 #EXTINF: -1 tvg-id = "kix" group-title = "🎬 khichtivi| Giải trí" tvg-logo ="https://static2.vieon.vn/vieplay-image/thumbnail_v4/2022/02/21/h8hfr6y8_thumbnail-kix-copy_296_168.webp", KIX HD ID
