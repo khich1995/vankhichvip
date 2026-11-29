@@ -1675,17 +1675,18 @@ http://37.27.111.214:8080/live/94/hls.m3u8
 #EXTINF:-1 tvg-id="blueantent" group-title="🎬 Khích TiVi" tvg-logo="https://i.ibb.co/j6vx4SJ/Rock-Entertainment-khichTV.png" ,Rock Entertainment FHD
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/81.0.4044.138 
-https://live.eac-news.com/live/streams/rock_entertainment.m3u8
+https://live.pdtvhd.com/hls/RockEntertainment.m3u8
 #EXTINF:-1 tvg-id="blueantext" group-title="Khích TiVi" tvg-logo="https://i.ibb.co/pdXJvJc/ROCK-Action-khich-TV.jpg" ,ROCK Action FHD
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/81.0.4044.138 Safari/537.36
 http://50.7.233.114:8278/Rockaction/playlist.m3u8
 #×'c×=%Quốc Tế kix-":-#
 #EXTINF:-1 tvg-id="blueantent" group-title="🎬 Khích TiVi" tvg-logo="https://i.ibb.co/j6vx4SJ/Rock-Entertainment-khichTV.png" ,Rock Entertainment HD
-http://180.165.38.87:8888/udp/230.1.2.181:11111
+https://live.pdtvhd.com/hls/RockEntertainment.m3u8
 #https://stream1.cinerama.uz/1232/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="blueantext" group-title="Khích TiVi" tvg-logo="https://i.ibb.co/v1ByMFd/64e856a6acfdaa1696434e93-icons-action-p-800.webp" ,ROCK Action HD
-http://180.165.38.87:8888/udp/230.1.2.181:11111
+https://live.pdtvhd.com/hls/RockAction.m3u8
+#http://180.165.38.87:8888/udp/230.1.2.181:11111
 
 #EXTINF:-1 tvg-id="vtv1hd" group-title="❤️| KÊNH HBO ASIA" tvg-logo="https://turbocontent-agmtw-blog.vercel.app/notion-images/db9bba86-fe64-4b63-84f1-fcd6eaf284dd.png", HBO ASIA🇺🇸
 
@@ -1731,10 +1732,10 @@ http://nor3live.win:80/livehttpplay?channel_id=23350
 #EXTINF: -1 tvg-id = "kix" group-title = "🎬 khichtivi| Giải trí" tvg-logo ="https://autenticatv.pe/wp-content/uploads/2021/01/logo-web.png", Auténtica HD
 https://live.obslivestream.com/autenticatvmux/index.m3u8
 #EXTINF: -1 tvg-id = "kix" group-title = "🎬 khichtivi| Giải trí" tvg-logo ="https://static2.vieon.vn/vieplay-image/thumbnail_v4/2022/02/21/h8hfr6y8_thumbnail-kix-copy_296_168.webp", KIX HD ID
-
+https://familyhls.avatv.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="cinemaworldhd" group-title="🎬Test khichtivi| Giải trí" tvg-logo="https://static2.vieon.vn/vieplay-image/thumbnail_v4/2021/05/27/k40j9xch_cinema-world6b652603623c2f38eb586f156e9f4ac8_296_168.webp", CinemaWorld (HD 🇱🇷
 #EXTVLCOPT:http-user-agent=KhichTivi
-https://familyhls.avatv.live/hls/stream.m3u8
+https://live.pdtvhd.com/hls/cinemaworld.m3u8
 #EXTINF:-1 tvg-id="tlchd" group-title="🎬 Khích TiVi" tvg-logo="https://i.ibb.co/c2kb3GM/TLC-khichTV.png" catchup="append" catchup-days="2" catchup-source="https://tshift.fptplay.net/dvr/travelliving_1000.stream/chunks_dvr_range-${start}-${offset}.m3u8", TLC
 https://dogus-live.daioncdn.net/tlc/tlc.m3u8
 
