@@ -200,9 +200,11 @@ https://cdn.livekjc.net/klive2/gg88-Live-melon_6ab511bb7546cfcb94890a4c/index.m3
 #_"_khich Live cakhai*""_**#############
 
 #EXTINF:-1 tvg-id="90phuttvhd" ugroup-title="Live khichVip" tvg-logo="https://static.90phutqq.cc/images/logo-90phut.png", 90phut 1  FULL HD
-https://live2.jorvakstreamcache.com/live/channel6.m3u8
+https://live2.streamhaulcdn.com/livecdn/channel-15.m3u8?auth_key=3000001796502340-0-0-c7859387bbe1d5c510351a38013465ca
+#https://live2.jorvakstreamcache.com/live/channel6.m3u8
 #EXTINF:-1 tvg-id="90phuttvhd" ugroup-title="Live khichVip" tvg-logo="https://static.90phutqq.cc/images/logo-90phut.png", 90phut 2 FULL HD
-https://live2.jorvakstreamcache.com/live/channel2.m3u8
+https://live3979.zundrixmediapipeline.com/live/channel12.m3u8
+#https://live2.jorvakstreamcache.com/live/channel2.m3u8
 #EXTINF:-1 tvg-id="90phuttvhd" ugroup-title="Live khichVip" tvg-logo="https://static.90phutqq.cc/images/logo-90phut.png", 90phut 3 FULL HD
 https://live2.jorvakstreamcache.com/live/channel1.m3u8
 #EXTINF:-1 tvg-id="90phuttvhd" ugroup-title="Live khichVip" tvg-logo="https://static.90phutqq.cc/images/logo-90phut.png", 90phut 4 FULL HD
