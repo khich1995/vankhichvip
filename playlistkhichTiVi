@@ -112,7 +112,7 @@ https://vtvgolivepre-vtv02.vtvdigital.vn/hls/vtv/live/vtv6__vtv720p-h264/index.m
 #https://dethich.pw/vtv6/index.m3u8
 #-""-update khích TiVi*-'-
 
-#EXTINF:0 tvg-id="vtv1hd" group-title="❤️3️⃣0️⃣/1️⃣1️⃣/2️⃣0️⃣2️⃣6️⃣📡|UPDATE By khích📺" tvg-logo="https://i.ibb.co/grKqtMt/Up-Da-Te-khich-Tivi-png.jpg" catchup="append" catchup-days="2" catchup-source="https://tshift.fptplay.net/dvr/vtc1_1500.stream/chunks_dvr_range-${start}-${offset}.m3u8",UPDATE khích TiVi|⏰1:46:29|📆|30/11/2026 FHD
+#EXTINF:0 tvg-id="vtv1hd" group-title="❤️0️⃣6️⃣/1️⃣2️⃣/2️⃣0️⃣2️⃣6️⃣📡|UPDATE By khích📺" tvg-logo="https://i.ibb.co/grKqtMt/Up-Da-Te-khich-Tivi-png.jpg" catchup="append" catchup-days="2" catchup-source="https://tshift.fptplay.net/dvr/vtc1_1500.stream/chunks_dvr_range-${start}-${offset}.m3u8",UPDATE khích TiVi|⏰1:46:29|📆|06/12/2026 FHD
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv1/master.m3u8
 #https://dethich.pw/vtv1/index.m3u8
 #https://byvn.net/Khichtivi-vtv1-full-hd?token/index.m3u8
@@ -206,7 +206,8 @@ https://live2.streamhaulcdn.com/livecdn/channel-15.m3u8?auth_key=300000179650234
 https://live3979.zundrixmediapipeline.com/live/channel12.m3u8
 #https://live2.jorvakstreamcache.com/live/channel2.m3u8
 #EXTINF:-1 tvg-id="90phuttvhd" ugroup-title="Live khichVip" tvg-logo="https://static.90phutqq.cc/images/logo-90phut.png", 90phut 3 FULL HD
-https://live2.jorvakstreamcache.com/live/channel1.m3u8
+https://live3979.zundrixmediapipeline.com/live/channel2.m3u8
+#https://live2.jorvakstreamcache.com/live/channel1.m3u8
 #EXTINF:-1 tvg-id="90phuttvhd" ugroup-title="Live khichVip" tvg-logo="https://static.90phutqq.cc/images/logo-90phut.png", 90phut 4 FULL HD
 https://live2.jorvakstreamcache.com/live/channel21.m3u8
 #EXTINF:-1 tvg-id="90phuttvhd" ugroup-title="Live khichVip" tvg-logo="https://i.ibb.co/9ktnYdCR/cakhaitv-4k-logo-khichtv.png", CAKHAITV 5 FULL HD
