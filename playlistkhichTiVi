@@ -1477,7 +1477,7 @@ udp://@225.1.2.233:30120
 #EXTVLCOPT:http-user-agent=VLC/3.0.9 LibVLC/3.0.9 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
 #EXTVLCOPT:network-caching=1000
 #https://linear-82.frequency.stream/dist/localnow/82/hls/master/playlist.m3u8
-http://50.7.233.114:8278/hbohits_twn/playlist.m3u8
+http://caonima.898757.xyz/l/R1UffU1eCG8IgQw36079EIJGKeLVzZ40bfEGM9HXKEB9_OnZBAorZrSV15qluycA/index.m3u8
 #EXTINF:-1 group-title="Quốc Tê" tvg-logo="https://i.imgur.com/NzROY7r.png" tvg-id="dabe06d5e4ded0a7f47ed44c1f49c10b",Cinemax FHD
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
