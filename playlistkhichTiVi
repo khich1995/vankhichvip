@@ -1661,13 +1661,13 @@ https://zoomoo-samsungau.amagi.tv/playlist.m3u8
 #EXTVLCOPT: http-user-agent = KhichTivi
 
 #EXTINF:-1 tvg-id="hits" group-title="Quốc Tế" tvg-logo="https://i.ibb.co/5cx42Md/hits-khichtv.jpg", HITS
-http://caonima.898757.xyz/l/HtixQu_abRieyyIKMQQ1qa_nhUzWrT3O-ds4C9RHXW_4UfOvQNrEnYTTaaI92SVb/index.m3u8
+http://62.210.89.250:24696/?id=177bf15b972c9511
 #EXTINF:-1 tvg-id="hits" group-title="Quốc Tế" tvg-logo="https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/391_144.png",HITS MOVIES
 
 #EXTINF:-1 tvg-id="hits" group-title="Quốc Tế" tvg-logo="https://img-zlr1.tv360.vn/image1/2020_09_23/1600822031726/ae85cde5214a_640_360.png", HITS khích TiVi
 
 #EXTINF:-1 tvg-id="hits" group-title="Quốc Tế" tvg-logo="https://i.ibb.co/4ZJ47RYV/HITS-Movies-logo-Khich-TV.png",HITS MOVIES khích TV
-http://50.7.233.114:8278/Hitsmovie/playlist.m3u8
+
 #https://cdn.inteltelevision.com/4987/Hitsmovie/playlist.m3u8?t=1776700761&token=0989599735d6ac3c466a6980145cd7f2
 #EXTINF: -1 tvg-id = "moviebox" group-title = "📦 Khích TiVi|Movies Box " tvg-logo = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSq80fouu3RHBgf8eQ2AOOgy5L7zLjhKCRhlA&usqp=CAU",Movies Box 
 https://cdn3.skygo.mn/live/disk1/Moviebox/HLS-FTA/Moviebox.m3u8
