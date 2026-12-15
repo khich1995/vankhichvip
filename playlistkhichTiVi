@@ -1477,7 +1477,7 @@ udp://@225.1.2.233:30120
 #EXTVLCOPT:http-user-agent=VLC/3.0.9 LibVLC/3.0.9 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
 #EXTVLCOPT:network-caching=1000
 #https://linear-82.frequency.stream/dist/localnow/82/hls/master/playlist.m3u8
-http://caonima.898757.xyz/l/R1UffU1eCG8IgQw36079EIJGKeLVzZ40bfEGM9HXKEB9_OnZBAorZrSV15qluycA/index.m3u8
+http://62.210.89.250:24696/?id=00855506a0845597
 #EXTINF:-1 group-title="Quốc Tê" tvg-logo="https://i.imgur.com/NzROY7r.png" tvg-id="dabe06d5e4ded0a7f47ed44c1f49c10b",Cinemax FHD
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -1704,7 +1704,7 @@ http://62.210.89.250:24696/?id=0661066fe0c73e01
 http://62.210.89.250:24696/?id=6671895ef25aa365
 #EXTINF:-1 tvg-id="hits" group-title="❤|HBO" tvg-logo="https://i.ibb.co/Tv3RzdF/HBO-HITS-Khich-TV.png", HBO HITS 
 #EXTINF:-1 tvg-id="hbohits" group-title="❤|HBO" tvg-logo="https://i.ibb.co/Tv3RzdF/HBO-HITS-Khich-TV.png", HBO HITS HD🇨🇳
-http://caonima.898757.xyz/l/R1UffU1eCG8IgQw36079EIJGKeLVzZ40bfEGM9HXKEB9_OnZBAorZrSV15qluycA/index.m3u8
+http://62.210.89.250:24696/?id=00855506a0845597
 #EXTINF:-1 tvg-id="hbofamily" group-title="❤|HBO" tvg-logo="https://i.ibb.co/YfkWh1p/Khich-TV-HBO-FAMILY.png", HBO FAMILY HD🇨🇳
 http://50.7.233.114:8278/Hbofamily/playlist.m3u8
 #EXTINF:-1 tvg-id="hbosignature" group-title="❤|HBO" tvg-logo="https://i.ibb.co/km8Tfkz/20231219-113613.jpg",hbosignature 
