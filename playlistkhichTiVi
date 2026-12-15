@@ -1710,11 +1710,11 @@ http://50.7.233.114:8278/Hbofamily/playlist.m3u8
 #EXTINF:-1 tvg-id="hbosignature" group-title="❤|HBO" tvg-logo="https://i.ibb.co/km8Tfkz/20231219-113613.jpg",hbosignature 
 http://50.7.233.114:8278/hbosignature_twn/playlist.m3u8
 #EXTINF:-1 tvg-id="cinemax" group-title="❤️| KÊNH Cinexam ASIA" tvg-logo="https://static2.vieon.vn/vieplay-image/thumbnail_v4/2022/08/04/ygyxarf0_cinemax_ngang_296_168.webp", CINEMAX 🇨🇳  
-http://50.7.233.114:8278/cinemax_twn/playlist.m3u8
+http://62.210.89.250:24696/?id=e7523788958c270f
 #EXTINF:-1 tvg-id="animax" group-title="❤️| KÊNH Cinexam ASIA" tvg-logo="https://static2.vieon.vn/vieplay-image/thumbnail_v4/2022/08/04/ygyxarf0_cinemax_ngang_296_168.webp", CINEMAX
 https://cdn.inteltelevision.com/4987/Cinemax/playlist.m3u8?t=1776701083&token=2abf6b3c6de6763c0c0d311a673c6223
 #EXTINF:-1 tvg-id="axn" group-title="🎬khichtivi| Giải trí" tvg-logo="https://static2.vieon.vn/vieplay-image/thumbnail_v4/2022/08/04/0z3i6qi1_axn_ngang6f7ad337e4ecb9e57fffad9974d05061_296_168.webp", AXN HD 🇨🇳
-http://50.7.233.114:8278/axn_twn/playlist.m3u8
+http://62.210.89.250:24696/?id=9df1a320815ef88c
 #https://streamer1.nexgen.bz/AXN/index.m3u8
 #EXTINF:-1 tvg-id="js2" group-title="🎬khichtivi| Giải trí" tvg-logo="https://i.ibb.co/DM9Bg20/axn-movies-khichtv.png",AXN MOVIES HD 🇨🇳
 https://fxtvhls.wns.live/hls/stream.m3u8
