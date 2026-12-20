@@ -300,7 +300,6 @@ https://fxtvhls.wns.live/hls/stream.m3u8
 #http://113.184.187.255:12343/udp/232.84.1.33:8172
 #EXTINF:-1 tvg-id="kkidshd" group-title="Miễn phí|K+" tvg-logo="https://i.ibb.co/CpJVbxHB/khich-Ti-Vi-K-sport5.jpg", K+ SPORT 5 (HD 9Mbps
 
-https://tv.vietanhtv.top/sctv/proxy.php/https://e11.endpoint.cdn.sctvonline.vn/cdn-secure/v1/sctvonline/1/45VufAK3l8dLGlF2maxQvQ/1800150892/PI8HI3T/live/sctv4/master.m3u8
 #http://113.184.187.255:12343/udp/225.1.3.78:30120
 
 #EXTINF:-1 tvg-id="phimvfc" group-title="khichtv " tvg-logo="https://diendantienganh.com/uploads/films-ielts-speaking.jpg",PHIM MOVIE
