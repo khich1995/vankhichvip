@@ -1628,7 +1628,7 @@ http://antm.dynu.net:14285/rtp/232.84.1.77:8436
 http://antm.dynu.net:14285/rtp/232.84.1.58:8328
 #EXTINF:0 tvg-id="womanhd" group-title="Khích TiVi QUỐC TẾ  - khichTV" tvg-logo="https://i.ibb.co/8dBssks/Hollywood-Classics-T-t-2022-2023.png",Hollywood Classics
 
-#EXTINF: -1 tvg-id = "womanhd" group-title = "📦 Khích TiVi|QT HBO" tvg-logo = "https://i.ibb.co/GQygVYYY/channel-card-woman-khichtivi.jpg", WOMAN HD👌khíchTV
+#EXTINF:0 tvg-id="womanhd" group-title = "📦 Khích TiVi|QT HBO" tvg-logo = "https://i.ibb.co/GQygVYYY/channel-card-woman-khichtivi.jpg", WOMAN HD👌khíchTV
 http://antm.dynu.net:14285/rtp/232.84.1.60:8232
 #EXTINF: -1 tvg-id = "cinemaxhd" group-title = "📦 Khích TiVi| In The Box" tvg-logo = "https://i.ibb.co/b7G07jh/Box1235-vbktv.jpg", Cinemax👌khíchTV
 
