@@ -90,20 +90,24 @@ https://vmttv.dpdns.org/tv360/?id=189
 #https://freem3u.xyz/api/live/play.m3u8?vid=189
 #EXTINF:-1 tvg-id="boomerang" group-title="❤Khích📺2️⃣0️⃣2️⃣6️⃣|VTV" tvg-logo="https://i.ibb.co/TqdkWhBL/VTV17-logo-khichtv.webp" catchup="append" catchup-days="2" catchup-iik="https://api.vthanhtivi.pw/v1/dvr/vieon/vtvcab6-on-sport-plus/${start}/${offset}", ❤VTV17 HD
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://freem3u.xyz/api/live/play.m3u8?vid=179
+https://vmttv.dpdns.org/tv360/?id=179
+#https://freem3u.xyz/api/live/play.m3u8?vid=179
 #https://s.pro.vn/KhichTiVi80-vtv17-HD?token/index.m3u8
 #EXTINF:-1 tvg-id="onsportsnews" group-title="❤2️⃣0️⃣2️⃣6️⃣|LIST KhichTiVi🛠|Box TV số DT 0355050296" tvg-logo="https://i.ibb.co/Xrb01PsV/vtv18-logo-khichtv.webp" catchup="append"catchup-days="2"catchup-source="https://code.khichivi.pw/xemlai/mytv/380/hd/dvr-${start}-${end}.m3u8",❤VTV18 HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
-https://freem3u.xyz/api/live/play.m3u8?vid=14
+https://vmttv.dpdns.org/tv360/?id=14
+#https://freem3u.xyz/api/live/play.m3u8?vid=14
 #https://tinyurl.com/khich-TiVi80-VTV18-HD?token/index.m3u8
 #EXTINF:-1 tvg-id="axnhd" group-title="khích TiVi|VTV" tvg-logo="https://i.ibb.co/DBmQgBb/VTV19-logo-2026-logo-khichtv.webp" catchup="append"catchup-days="2"catchup-source="https://code.khichivi.pw/xemlai/mytv/380/hd/dvr-${start}-${end}.m3u8",❤VTV19 HD
 #https://byvn.net/KhichTiVi-80-VTV19-phim-HAY?token/index.m3u8
 #https://restream.pdtvhd.com/memfs/9d8ab217-94af-467e-9e52-cdc125b99ccd.m3u8
-https://freem3u.xyz/api/live/play.m3u8?vid=15
+https://vmttv.dpdns.org/tv360/?id=15
+#https://freem3u.xyz/api/live/play.m3u8?vid=15
 #EXTINF:-1 tvg-id="onviegiaitri" group-title="❤Khích📺2️⃣0️⃣2️⃣6️⃣|VTV" group-logo="https://i.ibb.co/3RhKty7/VTV10-HD-khich-tivi.png" tvg-logo="https://i.ibb.co/tpm2gVpP/VTV20-logo-khichtivi.webp" ,❤VTV20 HD
 #EXTVLCOPT:http-user-agent=Dalvik/2.1 180
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
-https://freem3u.xyz/api/live/play.m3u8?vid=180
+https://vmttv.dpdns.org/tv360/?id=180
+#https://freem3u.xyz/api/live/play.m3u8?vid=180
 #EXTINF:-1 tvg-id="sctvhdpth" group-title="🇻🇳2️⃣0️⃣2️⃣6️⃣By Khích TiVi" tvg-logo="https://i.ibb.co/0sf14dc/Sctvphimtonghop.webp",KhichTiVi|SCTV Phim Tổng Hợp
 #EXTVLCOPT:http-user-agent=khíchtivi(Linux;Android 9)khích
 https://vmttv.dpdns.org/VTVGo/?sctvphim
@@ -125,29 +129,29 @@ https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv1/master.m3u8
 #EXTINF:-1 tvg-id="vinhlong1hd" group-title="Khích TiVi" tvg-logo="https://i.imgur.com/RYzjU7I.jpg",Vĩnh Long 1 FHD
 #EXTVLCOPT:http-user-agent=khichtivi
 #EXTVLCOPT:http-user-agent=ReactNativeVideo/3.4.4 (Linux;Android 9)
-https://freem3u.xyz/api/live/play.m3u8?vid=25
-#https://dethich.pw/thvl1/index.m3u8
+#https://freem3u.xyz/api/live/play.m3u8?vid=25
+https://dethich.pw/thvl1/index.m3u8
 #EXTINF:-1 tvg-id="vinhlong2hd" group-title="Khích TiVi" tvg-logo="https://i.imgur.com/8MxUNWR.jpg",Vĩnh Long 2 FHD
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #EXTVLCOPT:http-user-agent=ReactNativeVideo/3.4.4 (Linux;Android 9)
-#https://dethich.pw/thvl2/index.m3u8
-https://freem3u.xyz/api/live/play.m3u8?vid=26
+https://dethich.pw/thvl2/index.m3u8
+#https://freem3u.xyz/api/live/play.m3u8?vid=26
 #EXTINF:-1 tvg-id="vinhlong3hd" group-title="Khích TiViT" tvg-logo="https://i.imgur.com/jH0nW25.jpg",Vĩnh Long 3 FHD
-https://freem3u.xyz/api/live/play.m3u8?vid=219
-#https://dethich.pw/thvl3/index.m3u8
+#https://freem3u.xyz/api/live/play.m3u8?vid=219
+https://dethich.pw/thvl3/index.m3u8
 #EXTINF:-1 tvg-id="vinhlong4hd" group-title="Khích TiVi" tvg-logo="https://i.imgur.com/9IldS0L.jpg",Vĩnh Long 4 FHD
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537
-https://freem3u.xyz/api/live/play.m3u8?vid=220
-#https://dethich.pw/thvl4/index.m3u8
+#https://freem3u.xyz/api/live/play.m3u8?vid=220
+https://dethich.pw/thvl4/index.m3u8
 #EXTINF:-1 tvg-id="vinhlong5hd" group-title="Khích TiVi" tvg-logo="https://i.ibb.co/TDKgK3ZC/khich-Ti-Vi-logo-thvl5.jpg",Vĩnh Long 5 FHD
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 
 #EXTVLCOPT:http-user-agent=Mozil91la/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537
-https://freem3u.xyz/api/live/play.m3u8?vid=91
-#https://dethich.pw/travinh1/index.m3u8
+#https://freem3u.xyz/api/live/play.m3u8?vid=91
+https://dethich.pw/travinh1/index.m3u8
 #EXTINF: -1 tvg-id = "quangninh1" group-title = "🇻🇳 Khích TiVi| QTV" tvg-logo = "https://static2.vieon.vn/vieplay-image/thumbnail_v4/2021/11/08/urogkht3_quangninh1_296_168.webp", QTV1 HD | TH Quảng Ninh
-https://freem3u.xyz/api/live/play.m3u8?vid=82
-#https://live.baoquangninh.vn/qtvlive/tv1live.m3u8
+#https://freem3u.xyz/api/live/play.m3u8?vid=82
+https://live.baoquangninh.vn/qtvlive/tv1live.m3u8
 #EXTINF: -1 tvg-id = "quangninh3" group-title = "🇻🇳 Khích TiVi| Địa phương" tvg-logo = "https://static2.vieon.vn/vieplay-image/thumbnail_v4/2021/11/08/wb15fvsx_quangninh3_296_168.webp", QTV3 HD | TH Quảng Ninh
 https://live.baoquangninh.vn/qtvlive/tv3live.m3u8
 #--*khichTV Bong*--#
@@ -409,7 +413,8 @@ https://dethich.pw/htv1/index.m3u8
 #EXTINF:-1 tvg-id="htv1hd" group-title="💛|Khích📺 HTV" tvg-logo="https://static.vieon.vn/vieplay-image/avatar/2020/12/15/yxyqf42p_htv1.png",HTV1 HD
 https://freem3u.xyz/api/live/play.m3u8?vid=190
 #EXTINF:-1 tvg-id="htv2hd" group-title="💛|Khích📺 HTV" tvg-logo="https://i.ibb.co/DDprm2Dm/khichtv-logo-HTV2-HD.webp",Vie Channel HTV2 HD
-https://freem3u.xyz/api/live/play.m3u8?vid=191
+https://vmttv.dpdns.org/tv360/?id=191
+#https://freem3u.xyz/api/live/play.m3u8?vid=191
 #EXTINF:-1 tvg-id="htv2hd" group-title="💛|Khích📺 HTV" tvg-logo="https://static.vieon.vn/vieplay-image/avatar/2020/12/15/n2uwpyq8_htv2_viechannel.png",Vie Channel HTV2 FHD
 #EXTVLCOPT: http-user-agent = KhichTivi
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
@@ -430,7 +435,8 @@ https://live.fptplay53.net/epzhd1/htv3_vhls.smil/chunklist_b1800000.m3u8
 https://dethich.pw/htv4/index.m3u8
 #EXTINF:-1 tvg-id="htv5" group-title="💛|Khích📺 HTV" tvg-logo="https://i.ibb.co/wFHGSqv9/HTV5-Bchannel-logo-khichtv-4-4-2026.png",HTV5 FHD
 #EXTVLCOPT:http-user-agent=Dalvik/2.
-https://freem3u.xyz/api/live/play.m3u8?vid=151
+https://vmttv.dpdns.org/tv360/?id=151
+#https://freem3u.xyz/api/live/play.m3u8?vid=151
 #EXTINF:-1 tvg-id="htvkey" group-title="💛|Khích📺 HTV" tvg-logo="https://i.ibb.co/rKcGb6Y1/HTV6-logo-khichtivi-28-3-2026.webp",HTV6 HD BOLERO
 #EXTVLCOPT: http-user-agent = KhichTivi
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
@@ -451,13 +457,15 @@ https://freem3u.xyz/api/live/play.m3u8?vid=193
 #EXTVLCOPT:http-user-agent=ReactNativeVideo/3.4.4 (Linux;Android 9) ExoPlayerLib/2.13.3
 http://dvrfl05.bozztv.com/vch_vchannel6/index.m3u8
 #EXTINF:-1 tvg-id="htv9hd" group-title="💛|Khích📺 HTV" tvg-logo="https://i.ibb.co/WpggbkmN/khichtv-logo-htv9.jpg",HTV9 FHD
-https://freem3u.xyz/api/live/play.m3u8?vid=194
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://vmttv.dpdns.org/tv360/?id=vtv2
+#https://freem3u.xyz/api/live/play.m3u8?vid=194
+#EXTVLOPT:http-user-agent=Dalvik/2.1.0
 #EXTINF:-1 tvg-id="htv9hd" group-title="💛|Khích📺 HTV" tvg-logo="https://static.vieon.vn/vieplay-image/avatar/2020/12/15/fumnfkgr_htv9hd.png",HTV9 HD
 #EXTVLCOPT: http-user-agent = KhichTivi
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0=194
 #EXTVLCOPT:http-user-agent=ReactNativeVideo/3.4.4 (Linux;Android 9) ExoPlayerLib/2.1
-https://freem3u.xyz/api/live/play.m3u8?vid=194
+https://vmttv.dpdns.org/tv360/?id=194
+#https://freem3u.xyz/api/live/play.m3u8?vid=194
 #EXTINF: -1 tvg-id = "htvcoop" group-title = "💛Khích📺|HTV" tvg-logo = "https://static.vieon.vn/vieplay-image/avatar/2020/12/15/ef3k8dni_htv_coop.png",HTV CO.OP
 #EXTVLCOPT: http-user-agent = KhichTivi
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
@@ -476,28 +484,31 @@ https://dethich.pw/htvthethao/index.m3u8
 #EXTVLCOPT:http-user-agent=Dal
 #EXTINF:-1 tvg-id="htvthethaohd" group-title="💛Khích📺| HTV" tvg-logo="https://static.vieon.vn/vieplay-image/avatar/2020/12/15/5esq78z8_htv_the_thao.png",HTV THỂ THAO HD SV4
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.:=195
-
+https://vmttv.dpdns.org/tv360/?id=195
 #EXTINF:-1 tvg-id="htvcthuanviet" group-title="💛|Khích📺 HTV" tvg-logo="https://upload.wikimedia.org/wikipedia/vi/8/8c/HTVC_thuanviet.png",HTVC THUẦN VIỆT
 https://dethich.pw/htvcthuanviet/index.m3u8
 #EXTINF:-1 tvg-id="htvcthuanviethd" group-title="💛|Khích📺 HTV" tvg-logo="https://static2.vieon.vn/vieplay-image/thumbnail_v4/2022/03/31/f1awhyku_htvcthuanviet_296_168.webp",HTVC THUẦN VIỆT HD
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #EXTVLCOPT: http-user-agen=13 KhichTivi
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
-https://freem3u.xyz/api/live/play.m3u8?vid=13
+https://vmttv.dpdns.org/tv360/?id=13
+#https://freem3u.xyz/api/live/play.m3u8?vid=13
 #EXTINF:-1 tvg-id="htvcgiadinhhd" group-tile="💛Khích📺| HTV" tvg-logo="https://static.vieon.vn/vieplay-image/avatar/2020/12/15/8gqjv4o5_htvc_gia_dinh.png",HTVC GIA ĐÌNH FHD
 #EXTVLCOPT: http-user-agent = KhichTivi
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
-https://freem3u.xyz/api/live/play.m3u8?vid=11
+https://vmttv.dpdns.org/tv360/?id=11
+#https://freem3u.xyz/api/live/play.m3u8?vid=11
 #https://toiyeuvietnam.dpdns.org/CoBan/htvc-gia-dinh/TuyetDoiKhongKinhDoanh.m3u8
-#EXTINF:-1 tvg-id="htvcgiadinhhd" group-tile="💛Khích📺| HTV" tvg-logo="https://i.ibb.co/67Xqc0kB/Cartoonito-khichtv-logo.webp",CARTOONITO🧸 HD
+#EXTINF:-1 tvg-id="htvcgiadhhd" group-tile="💛Khích📺| HTV" tvg-logo="https://i.ibb.co/67Xqc0kB/Cartoonito-khichtv-logo.webp",CARTOONITO🧸 HD
 https://liveh34.vtvprime.vn/hls/HTVGIADINH/03.m3u8
 #EXTINF:-1 tvg-id="htvcgiadinhhd" group-tile="💛Khích📺| HTV" tvg-logo="https://i.ibb.co/JFtCqrxt/Cartoon-Network-khichtvi-logo.webp",CN🎃 HD
 #EXTINF:-1 group-title="💛Khích📺| HTV" tvg-id="htvcphunuhd" tvg-logo="https://static2.vieon.vn/vieplay-image/thumbnail_v4/2022/03/31/962h3dtj_htvcphunu_296_168.webp", HTVC PHU NỮ HD
-#EXTVLCOPT: http-user-agent = KhichTivi
+#EXTVLCOPT: http-user-agent KhichTivi
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
-https://freem3u.xyz/api/live/play.m3u8?vid=191
+https://vmttv.dpdns.org/tv360/?id=191
+#https://freem3u.xyz/api/live/play.m3u8?vid=191
 #EXTINF:-1 group-title="💛Khích📺| HTV" tvg-id="htvcphunuhd" tvg-logo="https://static2.vieon.vn/vieplay-image/thumbnail_v4/2022/03/31/962h3dtj_htvcphunu_296_168.webp", HTVC PHỤ NỮ FHD
 #EXTVLCOPT: http-user-agent = KhichTivi
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
@@ -506,16 +517,19 @@ https://dethich.pw/htvcphunu/index.m3u8
 #EXTVLCOPT: http-user-agent = KhichTivi
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0:=133
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
-https://freem3u.xyz/api/live/play.m3u8?vid=133
+https://vmttv.dpdns.org/tv360/?id=133
+#https://freem3u.xyz/api/live/play.m3u8?vid=133
 #EXTINF:-1 tvg-id="htvccanhac onhd" group-title="💛Khích📺| HTV" tvg-logo="https://static.vieon.vn/vieplay-image/avatar/2020/12/15/kba10f9g_htvc_ca_nhac.png",HTVC CA NHẠC HD
 #EXTVLCOPT: http-user-agent = KhichTivi
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
-https://freem3u.xyz/api/live/play.m3u8?vid=14
+https://vmttv.dpdns.org/tv360/?id=14
+#https://freem3u.xyz/api/live/play.m3u8?vid=14
 #EXTINF: -1 tvg-id = "htvcphimhd vieon" group-title = "💛Khích📺|vieOn" tvg-logo = "https://static.vieon.vn/vieplay-image/avatar/2020/12/15/km0yc4ss_htvc_phim.png",HTVC PHIM HD
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; Khichtivi) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
-https://freem3u.xyz/api/live/play.m3u8?vid=15
+https://vmttv.dpdns.org/tv360/?id=15
+#https://freem3u.xyz/api/live/play.m3u8?vid=15
 #EXTINF:-1 tvg-id="htvcphimhd ViettelTV" group-title="HTVc" tvg-logo="https://img-zlr1.tv360.vn/image1/2020/12/25/10/160886616399/c002b68d052e_640_360.png" catchup="append" catchup-days="2" catchup-source="https://tshift.fptplay.net/dvr/htvcmovieshd_1000.stream/chunks_dvr_range-${start}-${offset}.m3u8", HTVC PLUS
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; KhichTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
@@ -580,8 +594,8 @@ https://toiyeuvietnam.dpdns.org/TuyetDoiKhongKinhDoanh/vtvcab-1-vie-giai-tri-hd/
 #https://1.org.vn/Khích🇻🇳-80vie-giai-tri-HD-LIVE
 #EXTINF:0 tvg-id="vtvcab1hd" group-title="khichVIP VTVCab" tvg-logo="https://img-zlr1.tv360.vn/image1/2020_09_22/1600760787759/55ff2c9812b2_640_360.png",VTVCAB1 SCTV online FHD
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-#https://vpsttt.vietanhtv.top/tv360/tv360.php?id=180
-https://freem3u.xyz/api/live/play.m3u8?vid=180
+https://vmttv.dpdns.org/tv360/?id=180
+#https://freem3u.xyz/api/live/play.m3u8?vid=180
 #EXTINF:0 tvg-id="vtvcab2hd" group-title="VTVCab" tvg-logo="https://static2.vieon.vn/vieplay-image/thumbnail_v4/2022/08/02/b7xiixf4_vtvcab2-on-phim-viet-thumbf1932b18ec54e502ad4872c481e0207c_296_168.webp",ON PHIM VIỆT NAM HD🇻🇳
 #EXTVLCOPT:http-user-agent=ReactNativeVideo/3.4.4 (Linux;Android 9) ExoPlayerLib/2.13.3=175
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 =175
@@ -600,7 +614,8 @@ http://antm.dynu.net:14285/rtp/232.84.3.242:11374
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 #EXTVLCOPT:http-user-agent=ReactNativeVideo/3.4.4 (Linux;Android 9) ExoPlayerLib/2.13.3https://xem.truyenhinh.click/TichHop/OnLive/LIVE/?user=onmovies
 #EXTINF:0 tvg-id="vtvcab4hd" group-title="VTVCab" tvg-logo="https://img-zlr1.tv360.vn/image1/2023/02/16/16/1676540062912/f21d4df5b545_640_360.png" ,ON MOVIES
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.=181
-https://freem3u.xyz/api/live/play.m3u8?id=181
+https://vmttv.dpdns.org/tv360/?id=181
+#https://freem3u.xyz/api/live/play.m3u8?id=181
 #EXTINF:0 tvg-id="vvtvcab5hd" pgroup-title="VTVCab" tvg-logo="https://static2.vieon.vn/vieplay-image/thumbnail_v4/2023/06/21/tv61ia9i_vtvcab5c557e8386f9cda54f4215da0e89c0cd7_296_168.webp",VTVCab5 - E Channel
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0=182
 #EXTVLCOPT:http-user-agent=ReactNativeVideo/3.4.4 (Linux;Android 9) ExoPlayerLib/2.13.3
@@ -618,20 +633,24 @@ http://antm.dynu.net:14285/rtp/232.84.3.75:11602
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 =135
 #EXTVLCOPT:http-user-agent=ReactNativeVideo/3.4.4 (Linux;Android 9) ExoPlayerLib/2.13.3
 #EXTVLCOPT:http-user-agent=ReactNativeVideo/3.4.4 (Linux;Android 9) ExoPlayerLib/2.13.3?=
-https://freem3u.xyz/api/live/play.m3u8?id=135
+https://vmttv.dpdns.org/tv360/?id=135
+#https://freem3u.xyz/api/live/play.m3u8?id=135
 #EXTINF:-1 tvg-id="vtvcab8hd" group-title="VTVcab" tvg-logo="https://static2.vieon.vn/vieplay-image/thumbnail_v4/2022/12/22/pj2zc5vj_vtvcab-bibi_296_168.webp" catchup="append" catchup-days="2" catchup-source="https://api.vthanhtivi.pw/v1/dvr/vieon/vtvcab8-bibi/${start}/${offset}",VTVCAB8
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0=136
 #EXTVLCOPT:http-user-agent=ReactNativeVideo/3.4.4 (Linux;Android 9) ExoPlayerLib/2.13.3=178
-https://freem3u.xyz/api/live/play.m3u8?id=136
+https://vmttv.dpdns.org/tv360/?id=136
+#https://freem3u.xyz/api/live/play.m3u8?id=136
 #EXTINF:0 tvg-id="vtvcab8hd" group-title="VTVCab" tvg-logo="https://static2.vieon.vn/vieplay-image/thumbnail_v4/2022/12/22/pj2zc5vj_vtvcab-bibi_296_168.webp",ON BIBI
 https://freem3u.xyz/api/live/play.m3u8?id=175
 #EXTINF:0 tvg-id="vtvcab9hd" group-title="VTVCab" tvg-logo="https://static2.vieon.vn/vieplay-image/thumbnail_v4/2023/03/06/muq35ckg_vtvcab972bb1cda7c551a4dca108969ee17fb8a_296_168.webp" ,VTVCab9
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 =189
 #EXTVLCOPT:http-user-agent=ReactNativeVideo/3.4.4 (Linux;Android 9) ExoPlayerLib/2.13.3
-https://freem3u.xyz/api/live/play.m3u8?id=189
+https://vmttv.dpdns.org/tv360/?id=189
+#https://freem3u.xyz/api/live/play.m3u8?id=189
 #EXTINF:0 tvg-id="vtvcab7hd" group-title="VTVCab" tvg-logo="https://static2.vieon.vn/vieplay-image/thumbnail_v4/2022/08/02/53opprfc_vtvcab10-on-cine-thumb_296_168.webp",ON CINE
 #EXTVLCOPT:http-user-agent=ReactNativeVideo/3.4.4 (Linux;Android 9)=176=ExoPlayerLib/2.13.3
-https://freem3u.xyz/api/live/play.m3u8?id=175
+https://vmttv.dpdns.org/tv360/?id=175
+#https://freem3u.xyz/api/live/play.m3u8?id=175
 #EXTINF:-1 group-title="vtvcab10hd" tvg-logo="https://static2.vieon.vn/vieplay-image/thumbnail_v4/2023/08/15/6qd3yx7u_echannel_thumb14bb6471bf25a239b0b528ab0f151404_296_168.webp",ON E Channel
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0?=176
 https://freem3u.xyz/api/live/play.m3u8?id=176
@@ -639,7 +658,8 @@ https://freem3u.xyz/api/live/play.m3u8?id=176
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #khichtivi=184
 #EXTVLCOPT:http-user-agent=ReactNativeVideo/3.4.4 (Linux;Android 9) ExoPlayerLib/2.13.3
-https://freem3u.xyz/api/live/play.m3u8?id=184
+https://vmttv.dpdns.org/tv360/?id=184
+#https://freem3u.xyz/api/live/play.m3u8?id=184
 #EXTINF:0 tvg-id="vtvcab12hd" group-title="ON KhíchTiVi|VTVCab" tvg-logo="https://i.ibb.co/WpbcjpQ/on-khich-tivi.jpg" ,VTVCAB12 - STYLE TV FHD
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 =184
 http://antm.dynu.net:14285/rtp/232.84.1.244:9438
@@ -687,7 +707,8 @@ https://global-media.onlive.vn/live/viedramas/preview/master.m3u8
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #EXTVLCOPT:http-user-agent="khich TV"
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 187
-https://freem3u.xyz/api/live/play.m3u8?id=187
+https://vmttv.dpdns.org/tv360/?id=187
+#https://freem3u.xyz/api/live/play.m3u8?id=187
 #EXTINF:0 tvg-id="vtvcab20hd" group-title="khichtv VTVCab" tvg-logo="https://i.ibb.co/VpMbZfy0/ON-Music-Copyright-by-VTVcab-khichtivi.png",ON MUCIC
 http://aismile.dpdns.org/play/14Akq6k5mrt7iwRXq7uVniHRgpDhpZwlWeS5DbMfAd0/ts
 #EXTINF:-1 tvg-id="vtvcab21hd" group-title="VTVCab" tvg-logo="https://static2.vieon.vn/vieplay-image/thumbnail_v4/2022/12/22/apxqcysc_vtvcab-kids_296_168.webp" ,ON KIDS
@@ -705,14 +726,16 @@ https://freem3u.xyz/api/live/play.m3u8?id=179
 #EXTINF:-1 tvg-id="vtvcab22hd" group-title="VTVCab" tvg-logo="https://static2.vieon.vn/vieplay-image/thumbnail_v4/2022/12/22/i0zj1wvg_vtvcablife_296_168.webp", ON LIFE
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 =188
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
-https://freem3u.xyz/api/live/play.m3u8?vid=175188
+https://vmttv.dpdns.org/tv360/?id=175188
+#https://freem3u.xyz/api/live/play.m3u8?vid=175188
 #EXTINF:-1 tvg-id="vtvcab23hd" group-title="🧡| VTVcab" tvg-logo="https://static2.vieon.vn/vieplay-image/thumbnail_v4/2022/08/02/j8xthfzb_vtvcab23-on-golf-thumb_296_168.webp" catchup="append" catchup-days="2" catchup-source="https://api.vthanhtivi.pw/v2/dvr/vieon2/93fa8edc-c081-43a5-8aad-dd5d4527ccd6/${start}/${offset}", ON GOLF
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
 http://antm.dynu.net:14285/rtp/232.84.2.246:10876
 #EXTINF:-1 tvg-id="vtvcab23hd" group-title="🧡| VTVcab" tvg-logo="https://static2.vieon.vn/vieplay-image/avatar/2023/08/23/v9atjhmw_vtvcab23.png" catchup="append" catchup-days="2" catchup-source="https://api.khichtivi.pw/v2/dvr/vieon2/93fa8edc-c081-43a5-8aad-dd5d4527ccd6/${start}/${offset}", ON GOLF
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 tv360 169+ onlive 12248
-https://freem3u.xyz/api/live/play.m3u8?=169
+https://vmttv.dpdns.org/tv360/?id=169
+#https://freem3u.xyz/api/live/play.m3u8?=169
 
 
 #÷-'"khích VIP SCTV÷-'"#
