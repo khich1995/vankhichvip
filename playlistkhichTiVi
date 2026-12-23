@@ -1561,8 +1561,8 @@ https://vmttv.dpdns.org/tv360/?id=159
 #EXTVLCOPT: http-user-agent = KhichTivi
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/
-https://vmttv.dpdns.org/tv360/?id=9901
-#https://freem3u.xyz/api/live/play.m3u8?vid=9901
+#https://vmttv.dpdns.org/tv360/?id=9901
+https://freem3u.xyz/api/live/play.m3u8?vid=9901
 #EXTINF: -1 tvg-id = "kix" group-title = "🎬 khichtivi| Giải trí" tvg-logo ="https://i.ibb.co/twgRG0PQ/kix-HD-logo-khichtivi.png", KIX FHD MyTV🔓
 #EXTVLCOPT: http-user-agent = KhichTivi
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
@@ -1578,8 +1578,8 @@ http://antm.dynu.net:14285/rtp/225.1.2.144:30120
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","k":"NPGQjP4uBe4GAEbUDxSuyQ","kid":"CG0JpAv/OgCqbdTbr5wTsg"}],"type":"temporary"}
-https://vmttv.dpdns.org/tv360/?id=273
-#https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/wtv.smil/manifest.mpd
+#https://vmttv.dpdns.org/tv360/?id=273
+https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/wtv.smil/manifest.mpd
 
 #=*==_==BOX QT🎬-_=*#
 
