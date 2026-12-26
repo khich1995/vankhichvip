@@ -655,7 +655,8 @@ https://vmttv.dpdns.org/tv360/?id=175
 #https://freem3u.xyz/api/live/play.m3u8?id=175
 #EXTINF:-1 group-title="vtvcab10hd" tvg-logo="https://static2.vieon.vn/vieplay-image/thumbnail_v4/2023/08/15/6qd3yx7u_echannel_thumb14bb6471bf25a239b0b528ab0f151404_296_168.webp",ON E Channel
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0?=176
-https://freem3u.xyz/api/live/play.m3u8?id=176
+https://vmttv.dpdns.org/tv360/?id=176
+#https://freem3u.xyz/api/live/play.m3u8?id=176
 #EXTINF:0 tvg-id="vtvcab12hd" group-title="VTVCab" tvg-logo="https://static2.vieon.vn/vieplay-image/thumbnail_v4/2023/03/06/zg64gsxt_on-styleb8f508c8edc69dbf75b318ea1bc04f6c_296_168.webp" ,VTVCAB12 - STYLE TV
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #khichtivi=184
@@ -1563,8 +1564,8 @@ https://vmttv.dpdns.org/tv360/?id=159
 #EXTVLCOPT: http-user-agent = KhichTivi
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/
-#https://vmttv.dpdns.org/tv360/?id=9901
-https://freem3u.xyz/api/live/play.m3u8?vid=9901
+https://vmttv.dpdns.org/tv360/?id=9901
+#https://freem3u.xyz/api/live/play.m3u8?vid=9901
 #EXTINF: -1 tvg-id = "kix" group-title = "🎬 khichtivi| Giải trí" tvg-logo ="https://i.ibb.co/twgRG0PQ/kix-HD-logo-khichtivi.png", KIX FHD MyTV🔓
 #EXTVLCOPT: http-user-agent = KhichTivi
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
