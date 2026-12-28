@@ -1500,7 +1500,8 @@ http://antm.dynu.net:14285/rtp/232.84.1.19:8088
 #EXTVLCOPT: http-user-agent = KhichTivi
 #EXTVLCOPT:http-user-agent=ANTmekhichtv/17-03-24
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko8smt.passwdword.xyz/Smart.php?id=hbo
-http://antm.dynu.net:14285/rtp/232.84.2.138:10648
+https://server.pdtvhd.com/hls/HBOAsia.m3u8
+#http://antm.dynu.net:14285/rtp/232.84.2.138:10648
 #EXTINF:-1 tvg-id="hbohd" tvg-name="HBO" tvg-logo="https://i.ibb.co/NZLST1s/hbo-khich-Tivi-online-png.jpg" group-title="Quốc Tế",HBO khich TV Online🇻🇳
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.2
 #EXTVLCOPT:http-user-agent=VLC/3.0.9 LibVLC/3.0.9 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.
