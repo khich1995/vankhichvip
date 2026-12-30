@@ -39,7 +39,7 @@ https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv5/master.m3u8
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 
 #EXTVLCOPT:http-user-agent=ReactNativeVideo/3.4.4 =10043 (Linux;Android 9) ExoPlayerLib/2.13.3=10043
 #https://freem3u.xyz/api/live/play.m3u8?id=10043
-https://vmttv.dpdns.org/tv360/?id=vtv6
+https://vmttv.dpdns.org/tv360/?id=10043
 #http://s1ali.myclip.vn/video1/2024/03/12/21/552f1bc0/552f1bc0-8355-4960-9290-8ccecfc86790_5_.m3u8
 #EXTINF:0 tvg-id="vtv7hd" group-title="Khích📺2️⃣0️⃣2️⃣6️⃣KhíchTV|VTV"tvg-logo="https://i.ibb.co/NNXFYRh/vtv7-hd-khichtv.png",❤️VTV7 HD
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 
@@ -120,7 +120,7 @@ https://vtvgolivepre-vtv02.vtvdigital.vn/hls/vtv/live/vtv6__vtv720p-h264/index.m
 #https://dethich.pw/vtv6/index.m3u8
 #-""-update khích TiVi*-'-
 
-#EXTINF:0 tvg-id="vtv1hd" group-title="❤️2️⃣8️⃣/1️⃣2️⃣/2️⃣0️⃣2️⃣6️⃣📡|UPDATE By khích📺" tvg-logo="https://i.ibb.co/grKqtMt/Up-Da-Te-khich-Tivi-png.jpg" catchup="append" catchup-days="2" catchup-source="https://tshift.fptplay.net/dvr/vtc1_1500.stream/chunks_dvr_range-${start}-${offset}.m3u8",UPDATE khích TiVi|⏰1:46:29|📆|28/12/2026 FHD
+#EXTINF:0 tvg-id="vtv1hd" group-title="❤️3️⃣0️⃣/1️⃣2️⃣/2️⃣0️⃣2️⃣6️⃣📡|UPDATE By khích📺" tvg-logo="https://i.ibb.co/grKqtMt/Up-Da-Te-khich-Tivi-png.jpg" catchup="append" catchup-days="2" catchup-source="https://tshift.fptplay.net/dvr/vtc1_1500.stream/chunks_dvr_range-${start}-${offset}.m3u8",UPDATE khích TiVi|⏰1:46:29|📆|30/12/2026 FHD
 https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv1/master.m3u8
 #https://dethich.pw/vtv1/index.m3u8
 #https://byvn.net/Khichtivi-vtv1-full-hd?token/index.m3u8
