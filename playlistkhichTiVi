@@ -79,12 +79,12 @@ https://vtvgolive-ott4.vtvdigital.vn/live/huetv/playlist.m3u8
 https://dethich.pw/htv2/index.m3u8
 #https://freem3u.xyz/api/live/play.m3u8?id=191
 #EXTINF:-1 tvg-id="onechannel" group-title="❤Khích📺2️⃣0️⃣2️⃣6️⃣|VTV" tvg-logo="https://i.ibb.co/jTsx7jd/khich-Ti-Vi-online-VTV14.png",❤VTV14 HD EC
-https://vmttv.dpdns.org/tv360/?id=182
+https://ec03-pop1-hlc.tv360.vn/bpk-token/5x4pe3upkx2w4lejjdh6z6hsn3w7r4to/bpk-tv/212/output/212-audio_208000_eng_iv_5=206000-video_iv_5=3417600.m3u8
 #https://freem3u.xyz/api/live/play.m3u8?vid=182
 #EXTINF:-1 tvg-id="onvfamily" group-title="❤Khích📺2️⃣0️⃣2️⃣6️⃣|VTV" tvg-logo="https://i.ibb.co/gbFfCKX4/VTV15-khichtv.webp",❤VTV15 HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; KhichTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 =187 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
-https://vmttv.dpdns.org/tv360/?id=187
+https://ec04-pop1-hlc.tv360.vn/bpk-token/ssbvqj7qfzpspxju4kdjla2ye6kigwbh/bpk-tv/351/output/351-audio_208000_eng_iv_5=206000-video_iv_5=1067600.m3u8
 #https://freem3u.xyz/api/live/play.m3u8?vid=187
 #EXTINF:-1 tvg-id="onfootball" group-title="❤Khích📺2️⃣0️⃣2️⃣6️⃣|VTV" tvg-logo="https://i.ibb.co/NBz2jGG/VTV16-logo-khichtivi.webp" catchup="append" catchup-days="2" catchup-iik="https://api.vthanhtivi.pw/v1/dvr/vieon/vtvcab6-on-sport-plus/${start}/${offset}", ❤VTV16 HD
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
@@ -92,7 +92,7 @@ https://vmttv.dpdns.org/tv360/?id=189
 #https://freem3u.xyz/api/live/play.m3u8?vid=189
 #EXTINF:-1 tvg-id="boomerang" group-title="❤Khích📺2️⃣0️⃣2️⃣6️⃣|VTV" tvg-logo="https://i.ibb.co/TqdkWhBL/VTV17-logo-khichtv.webp" catchup="append" catchup-days="2" catchup-iik="https://api.vthanhtivi.pw/v1/dvr/vieon/vtvcab6-on-sport-plus/${start}/${offset}", ❤VTV17 HD
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://vmttv.dpdns.org/tv360/?id=179
+https://ec02-pop1-hlc.tv360.vn/bpk-token/khm3oxieokyf2frvbx6fbwnxlvi5tn25/bpk-tv/219/output/219-audio_208000_eng_iv_5=206000-video_iv_5=3417600.m3u8
 #https://freem3u.xyz/api/live/play.m3u8?vid=179
 #https://s.pro.vn/KhichTiVi80-vtv17-HD?token/index.m3u8
 #EXTINF:-1 tvg-id="onsportsnews" group-title="❤2️⃣0️⃣2️⃣6️⃣|LIST KhichTiVi🛠|Box TV số DT 0355050296" tvg-logo="https://i.ibb.co/Xrb01PsV/vtv18-logo-khichtv.webp" catchup="append"catchup-days="2"catchup-source="https://code.khichivi.pw/xemlai/mytv/380/hd/dvr-${start}-${end}.m3u8",❤VTV18 HD
@@ -108,11 +108,11 @@ https://vmttv.dpdns.org/tv360/?id=15
 #EXTINF:-1 tvg-id="onviegiaitri" group-title="❤Khích📺2️⃣0️⃣2️⃣6️⃣|VTV" group-logo="https://i.ibb.co/3RhKty7/VTV10-HD-khich-tivi.png" tvg-logo="https://i.ibb.co/tpm2gVpP/VTV20-logo-khichtivi.webp" ,❤VTV20 HD
 #EXTVLCOPT:http-user-agent=Dalvik/2.1 180
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
-https://vmttv.dpdns.org/tv360/?id=180
+https://ec01-pop1-hlc.tv360.vn/bpk-token/npdb2jyjnmncov7bu2dgvrq5e5v4mhjh/bpk-tv/211/output/211-audio_208000_eng_iv_5=206000-video_iv_5=3417600.m3u8
 #https://freem3u.xyz/api/live/play.m3u8?vid=180
 #EXTINF:-1 tvg-id="sctvhdpth" group-title="🇻🇳2️⃣0️⃣2️⃣6️⃣By Khích TiVi" tvg-logo="https://i.ibb.co/0sf14dc/Sctvphimtonghop.webp",KhichTiVi|SCTV Phim Tổng Hợp
 #EXTVLCOPT:http-user-agent=khíchtivi(Linux;Android 9)khích
-https://vmttv.dpdns.org/VTVGo/?sctvphim
+https://ec05-pop1-hlc.tv360.vn/bpk-token/nyai2m3uvsfdg5ygg2jg6aengnxabdjt/bpk-tv/349/output/349-audio_208000_eng_iv_5=206000-video_iv_5=1067600.m3u8
 #https://tinyurl.com/Khich-tivi-liveSCTVphimtonghop?tokey.m3u8
 #EXTINF:-1 tvg-id="vtv6hd" group-title="🇻🇳2️⃣0️⃣2️⃣6️⃣By Khích TiVi" tvg-logo="https://i.ibb.co/RTxZTX6x/VTV6-logo-khichtivi.webp",KhichTiVi|VTV6 Full HD
 #EXTVLCOPT:http-user-agent=khíchtivi(Linux;Android 9)
